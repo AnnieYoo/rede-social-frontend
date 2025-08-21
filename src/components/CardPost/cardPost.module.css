@@ -1,0 +1,33 @@
+.container{
+    border-bottom: 1px solid green;
+    padding: 1em;
+}
+.user{
+    display: flex;
+    gap: 1em;
+    align-items: center;
+    padding: 1em;
+}
+
+.postProfileImg{
+    height: 50px;
+    border-radius: 50%;
+}
+
+.content{
+    min-height: 200px;
+    padding: 1em;
+}
+
+.postImg{
+    height: 400px;
+   width: 250px;
+    object-fit: contain;
+    
+}
+
+.actions{
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+}
