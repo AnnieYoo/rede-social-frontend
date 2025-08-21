@@ -1,0 +1,17 @@
+.title{
+    text-align: center;
+    padding-top: 1em;
+}
+
+.loginForm{
+    display: flex;
+    flex-direction: column;
+    padding: 0.5em 2em 0em 2em;
+    gap: 0.75em
+}
+
+.loginButton{
+    color: black;
+    width: 50%;
+    align-self: center;
+}
