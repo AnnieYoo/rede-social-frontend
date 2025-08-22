@@ -1,13 +1,15 @@
 import CardPost from "../components/CardPost/CardPost"
+import Navbar from "../components/Navbar/Navbar"
 import style from "../styles/feedPage.module.css"
 
 export default function FeedPage(){
     return(<>
-    <nav className={style.navBar}><button>Perfil</button> <button>sair</button></nav>
-    <div>
-        <CardPost/>
-        <CardPost/>
-        <CardPost/>
+    <Navbar/>
+    <div className={style.feed}>
+       <CardPost/>
+       <CardPost/>
+       <CardPost/>
+      
     </div>
     </>)
 }

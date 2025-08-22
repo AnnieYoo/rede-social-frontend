@@ -1,12 +1,17 @@
 .container{
     border-bottom: 1px solid green;
-    padding: 1em;
+    max-width: 320px;
+    width: 100%;
+    margin: 0 auto;
+    overflow-x: hidden;
+    padding-top: 2em;
 }
 .user{
     display: flex;
     gap: 1em;
     align-items: center;
     padding: 1em;
+    width: 100%;
 }
 
 .postProfileImg{
@@ -15,19 +20,25 @@
 }
 
 .content{
-    min-height: 200px;
-    padding: 1em;
+    width: 100%;
+}
+
+.postText{
+    width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .postImg{
-    height: 400px;
-   width: 250px;
+    max-width: 100%;
+    display: block;
+    height: auto;
     object-fit: contain;
     
 }
 
 .actions{
     display: flex;
-    gap: 1em;
-    justify-content: center;
+    width: 100%;
+  
 }

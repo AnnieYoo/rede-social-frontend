@@ -1,11 +1,8 @@
-.navBar{
-    background-color: rgb(90, 167, 107);
-}
 
-button{
-    background-color: antiquewhite;
-    font-size: 1em;
-    color: black;
-    padding: 0.5em;
-    border-radius: 0.7em;
+.feed{
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+    width: 100%;
+    max-width: 320px;
 }
